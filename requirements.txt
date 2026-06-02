@@ -1,0 +1,13 @@
+# Requirements.txt - Python Dependencies
+# Lists all Python packages needed to run the Quotes application.
+# Docker will install these automatically using: pip install -r requirements.txt
+
+# Flask: Web framework for creating the API and serving web pages
+# Handles routing, request processing, and response generation
+Flask==2.3.3
+
+# Note: This is a minimal setup. In production, you might also use:
+# - python-dotenv: For environment variables
+# - gunicorn: Production WSGI server
+# - sqlalchemy: For database ORM
+# - cors: For handling cross-origin requests
